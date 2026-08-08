@@ -1,0 +1,152 @@
+[
+  {
+    "id": 101,
+    "name": "Butter Chicken",
+    "image": "https://loremflickr.com/400/300/chicken,curry?lock=3001",
+    "category": "Fast Food",
+    "price": 249,
+    "description": "Creamy tomato-based curry with tender chicken pieces, served with naan.",
+    "restaurantId": 1,
+    "rating": 4.6
+  },
+  {
+    "id": 102,
+    "name": "Paneer Tikka",
+    "image": "https://loremflickr.com/400/300/tandoori,grill?lock=3002",
+    "category": "Fast Food",
+    "price": 199,
+    "description": "Chargrilled cottage cheese cubes marinated in spiced yogurt.",
+    "restaurantId": 1,
+    "rating": 4.4
+  },
+  {
+    "id": 103,
+    "name": "Margherita Pizza",
+    "image": "https://loremflickr.com/400/300/pizza,cheese?lock=3003",
+    "category": "Pizza",
+    "price": 279,
+    "description": "Classic pizza topped with fresh mozzarella, tomato sauce and basil.",
+    "restaurantId": 2,
+    "rating": 4.5
+  },
+  {
+    "id": 104,
+    "name": "Farmhouse Pizza",
+    "image": "https://loremflickr.com/400/300/pizza,vegetable?lock=3004",
+    "category": "Pizza",
+    "price": 329,
+    "description": "Loaded with capsicum, onion, tomato, and mushroom on a cheesy base.",
+    "restaurantId": 2,
+    "rating": 4.3
+  },
+  {
+    "id": 105,
+    "name": "Classic Cheeseburger",
+    "image": "https://loremflickr.com/400/300/burger,cheese?lock=3005",
+    "category": "Burgers",
+    "price": 179,
+    "description": "Juicy grilled patty with melted cheese, lettuce, and house sauce.",
+    "restaurantId": 3,
+    "rating": 4.2
+  },
+  {
+    "id": 106,
+    "name": "Crispy Chicken Burger",
+    "image": "https://loremflickr.com/400/300/burger,chicken?lock=3006",
+    "category": "Burgers",
+    "price": 199,
+    "description": "Crunchy fried chicken fillet with spicy mayo and pickles.",
+    "restaurantId": 3,
+    "rating": 4.3
+  },
+  {
+    "id": 107,
+    "name": "French Fries",
+    "image": "https://loremflickr.com/400/300/fries,potato?lock=3007",
+    "category": "Fast Food",
+    "price": 99,
+    "description": "Crispy golden fries served with ketchup and cheese dip.",
+    "restaurantId": 3,
+    "rating": 4.0
+  },
+  {
+    "id": 108,
+    "name": "Chocolate Brownie",
+    "image": "https://loremflickr.com/400/300/chocolate,brownie?lock=3008",
+    "category": "Desserts",
+    "price": 129,
+    "description": "Warm fudgy brownie topped with chocolate sauce and nuts.",
+    "restaurantId": 4,
+    "rating": 4.8
+  },
+  {
+    "id": 109,
+    "name": "Red Velvet Cake",
+    "image": "https://loremflickr.com/400/300/cake,dessert?lock=3009",
+    "category": "Desserts",
+    "price": 149,
+    "description": "Soft red velvet sponge layered with cream cheese frosting.",
+    "restaurantId": 4,
+    "rating": 4.7
+  },
+  {
+    "id": 110,
+    "name": "Vanilla Ice Cream",
+    "image": "https://loremflickr.com/400/300/icecream,dessert?lock=3010",
+    "category": "Desserts",
+    "price": 89,
+    "description": "Classic creamy vanilla ice cream, served chilled.",
+    "restaurantId": 4,
+    "rating": 4.5
+  },
+  {
+    "id": 111,
+    "name": "Grilled Chicken Salad",
+    "image": "https://loremflickr.com/400/300/salad,chicken?lock=3011",
+    "category": "Healthy Meals",
+    "price": 219,
+    "description": "Fresh greens with grilled chicken, cherry tomatoes, and vinaigrette.",
+    "restaurantId": 5,
+    "rating": 4.4
+  },
+  {
+    "id": 112,
+    "name": "Quinoa Buddha Bowl",
+    "image": "https://loremflickr.com/400/300/quinoa,healthy?lock=3012",
+    "category": "Healthy Meals",
+    "price": 239,
+    "description": "Quinoa, roasted veggies, chickpeas, and tahini dressing.",
+    "restaurantId": 5,
+    "rating": 4.6
+  },
+  {
+    "id": 113,
+    "name": "Masala Chai",
+    "image": "https://loremflickr.com/400/300/tea,spice?lock=3013",
+    "category": "Beverages",
+    "price": 39,
+    "description": "Hot spiced tea brewed with milk, ginger, and cardamom.",
+    "restaurantId": 6,
+    "rating": 4.3
+  },
+  {
+    "id": 114,
+    "name": "Cold Coffee",
+    "image": "https://loremflickr.com/400/300/coffee,drink?lock=3014",
+    "category": "Beverages",
+    "price": 89,
+    "description": "Chilled blended coffee topped with whipped cream.",
+    "restaurantId": 6,
+    "rating": 4.5
+  },
+  {
+    "id": 115,
+    "name": "Fresh Lime Soda",
+    "image": "https://loremflickr.com/400/300/lemonade,soda?lock=3015",
+    "category": "Beverages",
+    "price": 59,
+    "description": "Refreshing lime juice with soda, sweet or salted.",
+    "restaurantId": 6,
+    "rating": 4.1
+  }
+]

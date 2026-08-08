@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Spice Villa",
+    "image": "https://loremflickr.com/400/300/curry,food?lock=2001",
+    "cuisine": "North Indian",
+    "rating": 4.5,
+    "deliveryTime": "25-30 min",
+    "isOpen": true
+  },
+  {
+    "id": 2,
+    "name": "Pizza Palace",
+    "image": "https://loremflickr.com/400/300/pizza,food?lock=2002",
+    "cuisine": "Italian",
+    "rating": 4.3,
+    "deliveryTime": "20-25 min",
+    "isOpen": true
+  },
+  {
+    "id": 3,
+    "name": "Burger Barn",
+    "image": "https://loremflickr.com/400/300/burger,food?lock=2003",
+    "cuisine": "American Fast Food",
+    "rating": 4.1,
+    "deliveryTime": "15-20 min",
+    "isOpen": true
+  },
+  {
+    "id": 4,
+    "name": "Sweet Treats",
+    "image": "https://loremflickr.com/400/300/cake,dessert?lock=2004",
+    "cuisine": "Desserts & Bakery",
+    "rating": 4.7,
+    "deliveryTime": "30-35 min",
+    "isOpen": true
+  },
+  {
+    "id": 5,
+    "name": "Green Bowl",
+    "image": "https://loremflickr.com/400/300/salad,food?lock=2005",
+    "cuisine": "Healthy & Salads",
+    "rating": 4.4,
+    "deliveryTime": "20-25 min",
+    "isOpen": false
+  },
+  {
+    "id": 6,
+    "name": "Chai Point",
+    "image": "https://loremflickr.com/400/300/tea,coffee?lock=2006",
+    "cuisine": "Beverages & Snacks",
+    "rating": 4.2,
+    "deliveryTime": "10-15 min",
+    "isOpen": true
+  }
+]

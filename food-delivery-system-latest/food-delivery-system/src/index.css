@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Custom brand colors and reusable utility layers */
+@theme {
+  --color-brand-orange: #ff6b35;
+  --color-brand-dark: #1a1a2e;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
